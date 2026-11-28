@@ -30,7 +30,7 @@ module.Races = {
 		RaceTag = "hakai",
 	},
 	["KaioShin"] = {
-		PlayersPermission = {"nick5"},
+		PlayersPermission = {"uchihadebluelock"},
 		Icon = 88719027239897,
 		RaceName = "KaioShin",
 		RaceTag = "kaioshin",
