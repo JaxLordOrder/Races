@@ -36,7 +36,7 @@ module.Races = {
 		RaceTag = "kaioshin",
 	},
 	["Mahoraga"] = {
-		PlayersPermission = {"AstralBrawl","djdgfgfjdvvd","Nickfleks90"},
+		PlayersPermission = {"AstralBrawl","djdgfgfjdvvd","Nickfleks90","SingularityOder"},
 		Icon = 126275912972530,
 		RaceName = "mahoraga",
 		RaceTag = "mahoraga",
