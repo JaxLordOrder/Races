@@ -61,7 +61,7 @@ module.Races = {
 		RaceTag = "Instinto",
 	},
 	["Cosmic"] = {
-		PlayersPermission = {"ggg_ab2hr"},
+		PlayersPermission = {"ggg_ab2hr","ITACHI_HZM"},
 		Icon = 11229028251,
 		RaceName = "Cosmic",
 		RaceTag = "cosmic",
