@@ -25,7 +25,7 @@ module.Races = {
 		RaceTag = "majin",
 	},
 	["Hakaishin"] = {
-		PlayersPermission = {"Claaraxm"},
+		PlayersPermission = {"nick5"},
 		Icon = 75841837094533,
 		RaceName = "Hakaishin",
 		RaceTag = "hakai",
@@ -37,7 +37,7 @@ module.Races = {
 		RaceTag = "kaioshin",
 	},
 	["Mahoraga"] = {
-		PlayersPermission = {"lzdapenhah", "AstralBrawl","djdgfgfjdvvd","Nickfleks90","SingularityOder","QUERO_SHIDOU906"},
+		PlayersPermission = {"AstralBrawl","djdgfgfjdvvd","Nickfleks90","SingularityOder","QUERO_SHIDOU906"},
 		Icon = 126275912972530,
 		RaceName = "mahoraga",
 		RaceTag = "mahoraga",
